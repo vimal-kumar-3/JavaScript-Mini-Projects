@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Maker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Profile Card Maker 🎮</h1>
+
+        <div class="form-container">
+
+            <label for="name-input">Name</label>
+            <input type="text" id="name-input" placeholder="Enter your name">
+
+            <label for="bio-input">Bio</label>
+            <textarea id="bio-input" maxlength="80" placeholder="Write something about yourself"></textarea>
+
+            <p id="char-count">0/80</p>
+
+            <label for="color-input">Choose Color</label>
+            <input type="color" id="color-input" value="#3498db">
+
+            <label for="emoji-select">Choose Emoji</label>
+            <select id="emoji-select">
+                <option value="😎">😎 Cool</option>
+                <option value="🎮">🎮 Gamer</option>
+                <option value="🚀">🚀 Explorer</option>
+                <option value="🔥">🔥 Fire</option>
+            </select>
+            <button id="random-btn" type="button">🎲 Randomize</button>
+
+        </div>
+
+        <div id="card">
+            <div id="card-emoji">😎</div>
+            <h2 id="card-name">Your name</h2>
+            <p id="card-bio">Your bio will appear here...</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

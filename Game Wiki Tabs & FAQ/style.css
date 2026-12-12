@@ -1,0 +1,190 @@
+
+/* ===== General Styling ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #151b24;
+    color: #ffffff;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #65d46e;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #65d46e;
+    margin-bottom: 15px;
+}
+
+
+/* ===== Tabs Styling ===== */
+
+#tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 12px 25px;
+    border: 2px solid #65d46e;
+    border-radius: 8px;
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab:hover {
+    background-color: #2d5835;
+}
+
+.tab.active {
+    background-color: #65d46e;
+    color: #151b24;
+    font-weight: bold;
+}
+
+
+/* ===== Tab Panels Styling ===== */
+
+#panels {
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.panel {
+    background-color: #222c38;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #3b4b5c;
+    min-height: 150px;
+}
+
+/* Hidden attribute */
+
+.panel[hidden] {
+    display: none;
+}
+
+
+/* ===== FAQ Styling ===== */
+
+#faq {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background-color: #222c38;
+    border: 1px solid #3b4b5c;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+
+/* FAQ Question Button */
+
+.faq-q {
+    width: 100%;
+    padding: 18px;
+    background-color: #222c38;
+    color: white;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-q::after {
+    content: "+";
+    font-size: 22px;
+    color: #65d46e;
+}
+
+.faq-item.open .faq-q::after {
+    content: "−";
+}
+
+.faq-q:hover {
+    background-color: #2d3b49;
+}
+
+
+/* FAQ Answer */
+
+.faq-a {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease;
+}
+
+.faq-a p {
+    min-height: 0;
+    overflow: hidden;
+    padding: 0 18px;
+    color: #c5d0dc;
+    transition: padding 0.3s ease;
+}
+
+/* Open FAQ item */
+
+.faq-item.open .faq-a {
+    grid-template-rows: 1fr;
+}
+
+.faq-item.open .faq-a p {
+    padding: 15px 18px;
+}
+
+
+/* ===== Focus Styling ===== */
+
+button:focus-visible {
+    outline: 3px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    #tabs {
+        gap: 6px;
+    }
+
+    .tab {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .faq-q {
+        font-size: 14px;
+    }
+
+}
